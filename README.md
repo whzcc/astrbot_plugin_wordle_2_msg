@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **本仓库已停止维护。** 消息版与指令版已合并至 [astrbot_plugin_wordle_2](https://github.com/whzcc/astrbot_plugin_wordle_2)，请迁移至统一插件 v3.0.2 或更新版本。统一版支持 AstrBot 指令、AI 工具调用以及默认关闭的关键词监听。
+>
+> 迁移前请备份插件配置与重要数据，停用旧插件，再安装统一版并按照新 README 配置。请勿同时启用新旧版本。本仓库仅保留历史代码。
+
+---
+
 # astrbot_plugin_wordle_2_msg
 
 Forked from [astrbot_plugin_wordle](https://github.com/Raven95676/astrbot_plugin_wordle)
